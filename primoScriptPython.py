@@ -1,0 +1,1 @@
+print("Ciao da python da thonny")

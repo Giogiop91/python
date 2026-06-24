@@ -1,0 +1,5 @@
+print("Script python che chiama metodi oggetto")
+print("--------- chiamata metodo abs-----------")
+print((-5).__abs__())
+print("--------- chiamata metodo Upper case-----------")
+print(('Marii').upper())

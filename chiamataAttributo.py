@@ -1,0 +1,5 @@
+print("Script python che chiama attributo oggetto")
+print("--------- chiamata metodo real-----------")
+print((3+5j).real)
+print("--------- chiamata metodo imag-----------")
+print((3+5j).imag)
